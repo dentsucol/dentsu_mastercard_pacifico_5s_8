@@ -231,10 +231,10 @@ function App({ error, token, loggedIn, logOutAction }) {
     }
   }, [searchParams, error])
 
-  useEffect(() => {
-    const isModalViewed = localStorage.getItem('viewImageModal')
-    if (!isModalViewed)  setShowAceletatorX2(true)
-  }, [context.user])
+  // useEffect(() => {
+  //   const isModalViewed = localStorage.getItem('viewImageModal')
+  //   if (!isModalViewed)  setShowAceletatorX2(true)
+  // }, [context.user])
 
   useEffect(() => {
     if (token !== '') {
